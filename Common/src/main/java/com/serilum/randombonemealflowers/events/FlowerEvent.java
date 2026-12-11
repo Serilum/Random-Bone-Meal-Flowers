@@ -1,6 +1,6 @@
 package com.serilum.randombonemealflowers.events;
 
-import com.natamus.collective.functions.TaskFunctions;
+import com.serilum.collective.functions.TaskFunctions;
 import com.serilum.randombonemealflowers.util.Util;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.item.ItemStack;

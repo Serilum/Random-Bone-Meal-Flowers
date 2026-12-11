@@ -1,7 +1,7 @@
 package com.serilum.randombonemealflowers;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.randombonemealflowers.neoforge.events.NeoForgeFlowerEvent;
 import com.serilum.randombonemealflowers.util.Reference;
 import net.neoforged.neoforge.common.NeoForge;

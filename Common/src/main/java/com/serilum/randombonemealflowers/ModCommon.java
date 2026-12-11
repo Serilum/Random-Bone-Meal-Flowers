@@ -1,7 +1,7 @@
 package com.serilum.randombonemealflowers;
 
 
-import com.natamus.collective.globalcallbacks.GlobalCropCallback;
+import com.serilum.collective.globalcallbacks.GlobalCropCallback;
 import com.serilum.randombonemealflowers.config.ConfigHandler;
 import com.serilum.randombonemealflowers.events.FlowerEvent;
 import com.serilum.randombonemealflowers.util.Util;

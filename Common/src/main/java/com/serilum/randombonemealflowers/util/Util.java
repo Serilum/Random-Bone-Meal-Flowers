@@ -1,10 +1,10 @@
 package com.serilum.randombonemealflowers.util;
 
-import com.natamus.collective.config.DuskConfig;
-import com.natamus.collective.config.DuskConfigMigration;
-import com.natamus.collective.data.GlobalVariables;
-import com.natamus.collective.functions.BlockFunctions;
-import com.natamus.collective.functions.ConfigFunctions;
+import com.serilum.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfigMigration;
+import com.serilum.collective.data.GlobalVariables;
+import com.serilum.collective.functions.BlockFunctions;
+import com.serilum.collective.functions.ConfigFunctions;
 import com.serilum.randombonemealflowers.config.ConfigHandler;
 import com.serilum.randombonemealflowers.data.Variables;
 import net.minecraft.core.Registry;

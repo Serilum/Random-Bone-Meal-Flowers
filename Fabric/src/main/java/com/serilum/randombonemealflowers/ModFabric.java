@@ -1,7 +1,7 @@
 package com.serilum.randombonemealflowers;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.randombonemealflowers.util.Reference;
 import com.serilum.randombonemealflowers.util.Util;
 import net.fabricmc.api.ModInitializer;
